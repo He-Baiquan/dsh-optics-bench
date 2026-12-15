@@ -1,0 +1,4 @@
+- insert:
+    - id: optics-bench
+      name: 'dsh-optics-bench'
+      config: {}
