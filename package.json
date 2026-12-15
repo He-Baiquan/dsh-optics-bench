@@ -1,0 +1,29 @@
+﻿{
+  "name": "dsh-optics-bench",
+  "version": "1.0.0",
+  "description": "3D optical table and 2D x-y axis editor for a single-pixel projection setup: source-driven LED -> DMD reflection -> projection -> scene (transmit/diffuse) -> collection -> detector ray tracing, first-order quantities, and multi-device active selection.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/He-Baiquan/dsh-optics-bench" },
+  "homepage": "https://github.com/He-Baiquan/dsh-optics-bench",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
+
